@@ -1,363 +1,306 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta
-      name="description"
-      content="Anurag Tomar — software engineering portfolio."
-    />
-    <title>Anurag Tomar — Engineering Dossier</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
-    <link rel="stylesheet" href="dossier.css" />
-    <link rel="stylesheet" href="universal.css" />
-  </head>
-  <body>
-    <div class="loader" aria-hidden="true">
-      <div>
-        <b>AT</b>
-        <p>LOADING ENGINEERING DOSSIER</p>
-        <span></span>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#f4f0e7" data-theme-color>
+  <meta name="description" content="Anurag Tomar is a computer science student focused on Java backend engineering and security-aware software. Explore CineBook AI, NetSentry and Secure Bank Management System.">
+  <meta name="author" content="Anurag Tomar">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Anurag Tomar — Java · Backend · Secure Software">
+  <meta property="og:description" content="Selected engineering work in booking systems, network analysis and core Java applications.">
+  <meta property="og:url" content="https://anuragtomar.netlify.app/">
+  <meta property="og:image" content="https://anuragtomar.netlify.app/assets/img/og-card.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Anurag Tomar — Java · Backend · Secure Software">
+  <meta name="twitter:description" content="Selected engineering work in booking systems, network analysis and core Java applications.">
+  <meta name="twitter:image" content="https://anuragtomar.netlify.app/assets/img/og-card.png">
+  <title>Anurag Tomar — Java Backend Developer</title>
+  <link rel="canonical" href="https://anuragtomar.netlify.app/">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/favicon-32.png" sizes="32x32" type="image/png">
+  <link rel="icon" href="assets/img/favicon-16.png" sizes="16x16" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap">
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css">
+  <script>document.documentElement.classList.replace('no-js', 'js-enabled');</script>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Anurag Tomar",
+    "email": "mailto:tomaranurag724@gmail.com",
+    "jobTitle": "Software Developer",
+    "description": "Computer Science and Engineering student at DIT University, focused on Java backend engineering and security-aware software.",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Dehradun",
+      "addressCountry": "IN"
+    },
+    "affiliation": {
+      "@type": "CollegeOrUniversity",
+      "name": "DIT University"
+    },
+    "knowsAbout": ["Java", "Spring Boot", "Backend Development", "REST APIs", "MySQL", "Application Security", "Data Structures and Algorithms"],
+    "sameAs": ["https://github.com/Anurag-gg04"]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="scroll-progress" aria-hidden="true"><span class="scroll-progress__fill"></span></div>
+
+  <header class="site-header" id="top">
+    <div class="header-inner shell">
+      <a class="wordmark" href="#top" aria-label="Anurag Tomar, home">AT<span>·</span></a>
+      <p class="header-context"><span class="header-context__dot" aria-hidden="true"></span> DEHRADUN, INDIA <span class="header-context__divider">/</span> CLASS OF 2027</p>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
+        <span class="menu-toggle__label">MENU</span><span class="menu-toggle__icon" aria-hidden="true"><i></i><i></i></span>
+      </button>
+      <nav class="nav-links" id="site-nav" aria-label="Main navigation">
+        <a href="#work">Work</a>
+        <a href="#about">About</a>
+        <a href="#toolkit">Toolkit</a>
+        <a href="#education">Education</a>
+        <a class="nav-cta" href="#contact">Contact <span aria-hidden="true">↗</span></a>
+      </nav>
+      <button class="theme-toggle" type="button" data-theme-toggle aria-label="Switch to dark theme" aria-pressed="false">
+        <svg class="theme-icon theme-icon--sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3.6"/><path d="M12 2v2.1M12 19.9V22M4.93 4.93l1.48 1.48m11.18 11.18 1.48 1.48M2 12h2.1m15.8 0H22M4.93 19.07l1.48-1.48M17.59 6.41l1.48-1.48"/></svg>
+        <svg class="theme-icon theme-icon--moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.2 15.1A8.6 8.6 0 0 1 8.9 3.8 8.8 8.8 0 1 0 20.2 15.1Z"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero shell" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow__index">01</span> JAVA <span>·</span> BACKEND <span>·</span> SECURE SOFTWARE</p>
+        <h1 id="hero-title">I build the<br><span class="hero-title-accent">systems</span> behind<br>useful software<span class="hero-period">.</span></h1>
+        <div class="hero-intro-row">
+          <p class="hero-intro">I’m <strong>Anurag Tomar</strong> — a Computer Science student focused on Java backend engineering and security-aware applications. I like working where APIs, data and edge cases have to agree.</p>
+          <div class="hero-actions">
+            <a class="button button--primary magnetic" data-magnetic href="#work">Explore selected work <span aria-hidden="true">↘</span></a>
+            <a class="button button--text" href="mailto:tomaranurag724@gmail.com">Get in touch <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <div class="hero-meta" aria-label="Quick details">
+          <span><i aria-hidden="true">⌖</i> Dehradun, India</span>
+          <span><i aria-hidden="true">◷</i> B.Tech · Expected May 2027</span>
+          <span><i aria-hidden="true">⌘</i> DIT University</span>
+        </div>
+      </div>
+
+      <aside class="hero-visual" aria-label="A visual map of a backend request moving through application layers">
+        <div class="hero-visual__top"><span>FIELD NOTE / 001</span><span>REQUEST → RESPONSE</span></div>
+        <div class="system-map" aria-hidden="true">
+          <div class="system-map__grid"></div>
+          <div class="system-node system-node--request"><span class="system-node__icon">01</span><b>REQUEST</b><small>validated input</small></div>
+          <div class="system-connector system-connector--one"><i></i></div>
+          <div class="system-node system-node--service"><span class="system-node__icon">02</span><b>SERVICE</b><small>application logic</small></div>
+          <div class="system-connector system-connector--two"><i></i></div>
+          <div class="system-node system-node--data"><span class="system-node__icon">03</span><b>DATA</b><small>consistent state</small></div>
+          <div class="system-response"><span class="system-response__check">✓</span><span><b>RESPONSE</b><small>safe by design</small></span></div>
+          <span class="system-map__annotation system-map__annotation--a">AUTH</span>
+          <span class="system-map__annotation system-map__annotation--b">TRANSACTION</span>
+          <span class="system-map__cross system-map__cross--a">+</span>
+          <span class="system-map__cross system-map__cross--b">+</span>
+        </div>
+        <div class="hero-visual__bottom"><span>THINK IN LAYERS</span><span>BUILD WITH INTENT <b>↗</b></span></div>
+        <span class="hero-visual__index" aria-hidden="true">AT / 27</span>
+      </aside>
+      <div class="hero-footnote"><span>SOFTWARE ENGINEERING / SELECTED WORK</span><a href="#work" aria-label="Scroll to selected work">SCROLL TO EXPLORE <span aria-hidden="true">↓</span></a></div>
+    </section>
+
+    <div class="capability-strip" aria-label="Primary areas of work">
+      <div class="shell capability-strip__inner">
+        <span>JAVA</span><i aria-hidden="true">✳</i><span>SPRING BOOT</span><i aria-hidden="true">✳</i><span>REST APIS</span><i aria-hidden="true">✳</i><span>MYSQL</span><i aria-hidden="true">✳</i><span>APPLICATION SECURITY</span>
       </div>
     </div>
-    <div class="noise" aria-hidden="true"></div>
-    <header class="site-header">
-      <a class="logo" href="#top" aria-label="Anurag Tomar home"
-        >AT<span>_</span></a
-      >
-      <p>ANURAG TOMAR <i>/</i> ENGINEERING DOSSIER</p>
-      <button class="menu-button" aria-expanded="false" aria-controls="menu">
-        INDEX <span>+</span>
-      </button>
-    </header>
-    <nav id="menu" class="menu" aria-label="Main navigation">
-      <a href="#profile">01 / PROFILE</a
-      ><a href="#experience">02 / EXPERIENCE</a
-      ><a href="#work">03 / CASE FILES</a><a href="#lab">04 / ENGINEERING LAB</a
-      ><a href="#contact">05 / CONTACT</a>
-    </nav>
 
-    <main id="top">
-      <section class="hero" aria-labelledby="hero-title">
-        <div class="hero-meta">
-          <p><span></span> SYSTEM STATUS: AVAILABLE</p>
-          <p>DEHRADUN, INDIA <i>•</i> UTC +05:30</p>
-        </div>
-        <div class="hero-title">
-          <p class="label">SOFTWARE ENGINEER <i>×</i> PROBLEM SOLVER</p>
-          <h1 id="hero-title">
-            Build with intent.<br /><em>Ship with care.</em>
-          </h1>
-        </div>
-        <div class="hero-bottom">
-          <p>
-            Computer Science student turning thoughtful ideas into clear,
-            reliable digital products.
-          </p>
-          <a href="#work">EXPLORE CASE FILES <b>↓</b></a>
-        </div>
-        <div class="hero-code" aria-hidden="true">
-          <span>const</span> mindset = <i>"curious + practical"</i>;<br /><span
-            >const</span
-          >
-          focus = <i>"useful software"</i>;
-        </div>
-      </section>
-
-      <section
-        class="profile section"
-        id="profile"
-        aria-labelledby="profile-title"
-      >
-        <div class="section-number">01 <span>PROFILE</span></div>
-        <div class="profile-copy">
-          <h2 id="profile-title">I make software<br />people can use.</h2>
-          <p>
-            I'm Anurag Tomar, a Computer Science student who enjoys taking a
-            rough requirement all the way to a useful, dependable application. I
-            care about the details that make a product feel clear: sound logic,
-            clean interfaces, and code that is easy to work with.
-          </p>
-          <p>
-            My foundation is Java, JavaScript, OOP and DSA. I bring security
-            awareness too—but first and foremost, I build.
-          </p>
-        </div>
-        <aside class="profile-stats">
-          <div>
-            <small>CURRENTLY</small
-            ><b>Open to a Software<br />Engineering Internship</b>
-          </div>
-          <div>
-            <small>BUILD MODE</small><b><i></i> Product-minded developer</b>
-          </div>
-          <div><small>CORE STACK</small><b>Java / JS / SQL</b></div>
-        </aside>
-      </section>
-
-      <section
-        class="experience section"
-        id="experience"
-        aria-labelledby="experience-title"
-      >
-        <div class="section-heading">
-          <div class="section-number">02 <span>EXPERIENCE</span></div>
-          <p>2026 / PRESENT</p>
-        </div>
-        <article class="experience-card">
-          <div class="card-top">
-            <p>SKILLARIO</p>
-            <span>ACTIVE ROLE</span>
-          </div>
-          <div class="experience-title">
-            <h2 id="experience-title">Cybersecurity<br />Trainee Intern</h2>
-            <p>
-              Gaining practical experience analysing real web applications,
-              communicating technical findings, and working through structured
-              engineering workflows.
-            </p>
-          </div>
-          <div class="evidence">
-            <div>
-              <strong>15+</strong><span>LIVE APPLICATION<br />ASSESSMENTS</span>
-            </div>
-            <div>
-              <strong>CVSS</strong><span>RISK-BASED<br />PRIORITISATION</span>
-            </div>
-            <div>
-              <strong>OWASP</strong><span>STRUCTURED<br />METHODOLOGY</span>
-            </div>
-          </div>
-          <p class="toolbelt">
-            ENGINEERING SKILLS <b>ANALYSIS</b><b>REPORTING</b><b>DEBUGGING</b
-            ><b>SECURE SDLC</b>
-          </p>
-        </article>
-      </section>
-
-      <section
-        class="case-files section"
-        id="work"
-        aria-labelledby="work-title"
-      >
-        <div class="section-heading">
-          <div class="section-number">03 <span>SELECTED WORK</span></div>
-          <p id="work-title">CASE FILES / 03</p>
-        </div>
-        <div class="cases">
-          <article class="case active">
-            <button aria-expanded="true">
-              <span class="case-id">CF / 01</span
-              ><span
-                ><b>Bank Management System</b><em>SECURE ACCOUNT CORE</em></span
-              ><i>+</i>
-            </button>
-            <div class="case-body">
-              <p class="case-summary">
-                A multi-user Java account system, designed around fast retrieval
-                and disciplined credential handling.
-              </p>
-              <div class="result">
-                <small>NOTABLE DECISION</small>
-                <p>
-                  <strong>O(1)</strong> account retrieval with HashMap storage.
-                  <strong>Zero plaintext</strong> credentials through SHA-256
-                  PIN authentication.
-                </p>
-              </div>
-              <div class="tags">
-                <span>JAVA</span><span>OOP</span><span>COLLECTIONS</span
-                ><span>SHA-256</span
-                ><a
-                  href="https://github.com/anuragtomar"
-                  target="_blank"
-                  rel="noreferrer"
-                  >VIEW REPOSITORY ↗</a
-                >
-              </div>
-            </div>
-          </article>
-          <article class="case">
-            <button aria-expanded="false">
-              <span class="case-id">CF / 02</span
-              ><span
-                ><b>Smart Expense Tracker</b><em>PERSONAL FINANCE UI</em></span
-              ><i>+</i>
-            </button>
-            <div class="case-body">
-              <p class="case-summary">
-                A responsive finance tool that turns raw transactions into
-                useful decisions without losing simplicity.
-              </p>
-              <div class="result">
-                <small>NOTABLE DECISION</small>
-                <p>
-                  <strong>Full CRUD</strong> and live client-side filtering,
-                  paired with Chart.js visualisations and CSV export.
-                </p>
-              </div>
-              <div class="tags">
-                <span>JAVASCRIPT</span><span>CHART.JS</span><span>HTML</span
-                ><span>CSS</span
-                ><a
-                  href="https://github.com/anuragtomar"
-                  target="_blank"
-                  rel="noreferrer"
-                  >VIEW REPOSITORY ↗</a
-                >
-              </div>
-            </div>
-          </article>
-          <article class="case">
-            <button aria-expanded="false">
-              <span class="case-id">CF / 03</span
-              ><span
-                ><b>WorkFlowX Dashboard</b><em>PERSISTENT TASK FLOW</em></span
-              ><i>+</i>
-            </button>
-            <div class="case-body">
-              <p class="case-summary">
-                A drag-and-drop Kanban workspace built to make progress visible
-                and routine work easier to manage.
-              </p>
-              <div class="result">
-                <small>NOTABLE DECISION</small>
-                <p>
-                  <strong>Local persistence</strong>, reusable components, and
-                  real-time task-count analytics across workflow stages.
-                </p>
-              </div>
-              <div class="tags">
-                <span>JAVASCRIPT</span><span>WEB STORAGE</span><span>HTML</span
-                ><span>CSS</span
-                ><a
-                  href="https://github.com/anuragtomar"
-                  target="_blank"
-                  rel="noreferrer"
-                  >VIEW REPOSITORY ↗</a
-                >
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <section class="toolkit section" aria-labelledby="toolkit-title">
-        <div class="section-heading">
-          <div class="section-number">04 <span>TOOLKIT</span></div>
-          <p id="toolkit-title">WHAT I BUILD WITH</p>
-        </div>
-        <div class="toolkit-grid">
-          <div>
-            <small>LANGUAGES</small>
-            <p>Java<br />JavaScript<br />SQL<br />HTML &amp; CSS</p>
-          </div>
-          <div>
-            <small>ENGINEERING</small>
-            <p>OOP<br />Data Structures<br />Algorithms<br />SDLC</p>
-          </div>
-          <div>
-            <small>TOOLS</small>
-            <p>Git &amp; GitHub<br />MySQL<br />REST APIs<br />Chart.js</p>
-          </div>
-          <div>
-            <small>WORKING STYLE</small>
-            <p>
-              Debugging<br />Problem solving<br />Clear communication<br />Continuous
-              learning
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section class="lab section" id="lab" aria-labelledby="lab-title">
-        <div class="section-heading">
-          <div class="section-number">05 <span>ENGINEERING LAB</span></div>
-          <p>INTERACTIVE / PRODUCT MINDSET</p>
-        </div>
-        <div class="lab-grid">
-          <div>
-            <p class="label">BUILD QUALITY CHECK</p>
-            <h2 id="lab-title">Make every<br />detail count.</h2>
-            <p class="lab-copy">
-              Good software balances the right decisions: clear logic, useful
-              interfaces, maintainable code, and a little curiosity. This is the
-              way I approach every build.
-            </p>
-            <button id="scan-button" class="scan-button">
-              <span>◉</span> RUN BUILD REVIEW
-            </button>
-          </div>
-          <div class="console" aria-live="polite">
-            <div class="console-bar">
-              <span><i></i><i></i><i></i> ANURAG/BUILD-REVIEW</span
-              ><b id="console-state">READY</b>
-            </div>
-            <div class="console-main">
-              <div class="radar">
-                <div class="radar-line"></div>
-                <i class="r1"></i><i class="r2"></i><i class="r3"></i>
-              </div>
-              <div class="trust">
-                <small>BUILD SCORE</small><strong id="score">--</strong
-                ><span>/ 100</span>
-              </div>
-            </div>
-            <div id="console-log" class="console-log">
-              <p><b>›</b> Ready to review product decisions.</p>
-              <p><b>›</b> No external service is contacted.</p>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="credentials section">
-        <div class="section-number">05 <span>CREDENTIALS</span></div>
-        <ul>
-          <li>
-            <b>CodeFusion Coding Competition — Finalist</b
-            ><span>Manipal University</span>
-          </li>
-          <li><b>AlgoQuest 2026</b><span>National-level participant</span></li>
-          <li><b>Java Basics &amp; CSS</b><span>HackerRank certified</span></li>
-          <li><b>Introduction to Cybersecurity</b><span>Cisco</span></li>
-          <li>
-            <b>Cybersecurity Job Simulation</b
-            ><span>Commonwealth Bank / Forage</span>
-          </li>
-        </ul>
-      </section>
-    </main>
-    <footer id="contact">
-      <p class="label">OPEN CHANNEL / INTERNSHIP INQUIRIES</p>
-      <h2>Let's build<br /><em>the reliable thing.</em></h2>
-      <a class="email" href="mailto:tomaranurag724@gmail.com"
-        >tomaranurag724@gmail.com <span>↗</span></a
-      >
-      <div class="footer-meta">
-        <p>© 2026 ANURAG TOMAR</p>
-        <p>
-          <a
-            href="https://github.com/anuragtomar"
-            target="_blank"
-            rel="noreferrer"
-            >GITHUB ↗</a
-          >
-          <a
-            href="https://linkedin.com/in/anuragtomar"
-            target="_blank"
-            rel="noreferrer"
-            >LINKEDIN ↗</a
-          >
-        </p>
-        <p>BUILT WITH INTENT</p>
+    <section class="work section shell" id="work" aria-labelledby="work-title">
+      <div class="section-kicker" data-reveal><span>02 / SELECTED WORK</span><span class="section-kicker__line"></span><span>THREE BUILDS, THREE PROBLEMS</span></div>
+      <div class="section-heading" data-reveal>
+        <div><p class="eyebrow">PROJECT INDEX</p><h2 id="work-title">Built to solve.<br><em>Designed to hold up.</em></h2></div>
+        <p class="section-heading__aside">I’m most interested in the decisions behind an application: what happens under concurrent requests, how data is handled, and what makes a tool useful after the first demo.</p>
       </div>
-    </footer>
-    <script src="dossier.js"></script>
-  </body>
+
+      <div class="project-list">
+        <article class="project project--featured" data-reveal aria-labelledby="cinebook-title">
+          <div class="project-visual project-visual--cine">
+            <div class="project-visual__label"><span>01 / BOOKING SYSTEM</span><span>ILLUSTRATIVE UI</span></div>
+            <picture>
+              <source type="image/avif" srcset="assets/img/cinebook-visual-1x.avif 920w, assets/img/cinebook-visual-2x.avif 1840w" sizes="(max-width: 760px) 100vw, 46vw">
+              <source type="image/webp" srcset="assets/img/cinebook-visual-1x.webp 920w, assets/img/cinebook-visual-2x.webp 1840w" sizes="(max-width: 760px) 100vw, 46vw">
+              <img src="assets/img/cinebook-visual.svg" width="920" height="620" loading="lazy" decoding="async" alt="Illustration of CineBook's seat-selection flow, with a theatre seating grid and a reservation sequence from hold to confirmation.">
+            </picture>
+            <div class="visual-caption"><span>SEAT RESERVATION FLOW</span><span>TRANSACTION-AWARE</span></div>
+          </div>
+          <div class="project-content">
+            <div class="project-topline"><span>JAVA 21 / SPRING BOOT</span><span>PERSONAL PROJECT</span></div>
+            <h3 id="cinebook-title">CineBook <span>AI</span></h3>
+            <p class="project-lede">A full-stack movie ticket booking platform built around a tricky problem: keeping seat reservations correct when requests compete.</p>
+            <div class="case-grid">
+              <div><span class="case-label">THE PROBLEM</span><p>Two customers should never walk away with the same seat, even when they try to book it at nearly the same time.</p></div>
+              <div><span class="case-label">MY ROLE</span><p>Full-stack project development across booking APIs, reservation logic and browser-based flows.</p></div>
+              <div><span class="case-label">THE PROCESS</span><p>Model the booking states and keep the shared seat state authoritative at the database layer.</p></div>
+              <div><span class="case-label">THE SOLUTION</span><p>MySQL transactions, pessimistic row locks, temporary holds, idempotency keys and test-mode payment handling.</p></div>
+            </div>
+            <div class="project-result"><span>OUTCOME / NO PUBLIC METRIC CLAIMED</span><p>A full booking path from discovery and showtimes to seat selection, booking history and payment testing, with server-side protection against duplicate reservations.</p></div>
+            <div class="project-footer">
+              <div class="tag-list" aria-label="Technologies used"><span>Java 21</span><span>Spring Boot 3</span><span>MySQL</span><span>Spring Security</span><span>JWT</span><span>Redis</span><span>RabbitMQ</span><span>Docker</span></div>
+              <a class="project-link" href="https://github.com/Anurag-gg04" target="_blank" rel="noopener noreferrer">GitHub profile <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project project--reverse" data-reveal aria-labelledby="netsentry-title">
+          <div class="project-visual project-visual--net">
+            <div class="project-visual__label"><span>02 / SECURITY TOOLING</span><span>ILLUSTRATIVE UI</span></div>
+            <picture>
+              <source type="image/avif" srcset="assets/img/netsentry-visual-1x.avif 920w, assets/img/netsentry-visual-2x.avif 1840w" sizes="(max-width: 760px) 100vw, 46vw">
+              <source type="image/webp" srcset="assets/img/netsentry-visual-1x.webp 920w, assets/img/netsentry-visual-2x.webp 1840w" sizes="(max-width: 760px) 100vw, 46vw">
+              <img src="assets/img/netsentry-visual.svg" width="920" height="620" loading="lazy" decoding="async" alt="Illustration of NetSentry's network-flow analysis, showing a signal path through detection rules and an incident review queue.">
+            </picture>
+            <div class="visual-caption"><span>FLOW ANALYSIS</span><span>FIVE DETECTION RULES</span></div>
+          </div>
+          <div class="project-content">
+            <div class="project-topline"><span>JAVA 17 / REST API</span><span>LIVE DEMO</span></div>
+            <h3 id="netsentry-title">NetSentry</h3>
+            <p class="project-lede">A Java network-flow analyzer that turns CSV and JSON records into signals an operator can inspect and follow up.</p>
+            <div class="case-grid">
+              <div><span class="case-label">THE PROBLEM</span><p>Raw connection records are difficult to scan manually when suspicious patterns are spread across many events.</p></div>
+              <div><span class="case-label">MY ROLE</span><p>Java analyzer, REST API and browser-dashboard implementation.</p></div>
+              <div><span class="case-label">THE PROCESS</span><p>Parse CSV/JSON flow records, validate inputs and evaluate each record against clear detection rules.</p></div>
+              <div><span class="case-label">THE SOLUTION</span><p>Five detections plus alert filtering, correlation, JSON/CSV exports, JUnit 5 tests and an incident desk.</p></div>
+            </div>
+            <div class="project-result"><span>OUTCOME / NO PUBLIC BENCHMARK CLAIMED</span><p>A Java tool that turns network-flow records into reviewable alerts, exportable reports and trackable incident cases.</p></div>
+            <div class="project-footer">
+              <div class="tag-list" aria-label="Technologies used"><span>Java 17</span><span>Maven</span><span>REST API</span><span>HTML</span><span>CSS</span><span>JavaScript</span><span>JUnit 5</span></div>
+              <a class="project-link" href="https://netsentry-kl51.onrender.com/" target="_blank" rel="noopener noreferrer">Open live demo <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+
+        <article class="project" data-reveal aria-labelledby="bank-title">
+          <div class="project-visual project-visual--bank">
+            <div class="project-visual__label"><span>03 / CORE JAVA</span><span>ARCHITECTURE SKETCH</span></div>
+            <picture>
+              <source type="image/avif" srcset="assets/img/bank-visual-1x.avif 920w, assets/img/bank-visual-2x.avif 1840w" sizes="(max-width: 760px) 100vw, 46vw">
+              <source type="image/webp" srcset="assets/img/bank-visual-1x.webp 920w, assets/img/bank-visual-2x.webp 1840w" sizes="(max-width: 760px) 100vw, 46vw">
+              <img src="assets/img/bank-visual.svg" width="920" height="620" loading="lazy" decoding="async" alt="Architecture sketch of the Secure Bank Management System, connecting account models and banking operations to local file persistence.">
+            </picture>
+            <div class="visual-caption"><span>ACCOUNT + TRANSACTION MODEL</span><span>FILE-BASED PERSISTENCE</span></div>
+          </div>
+          <div class="project-content">
+            <div class="project-topline"><span>JAVA / OBJECT-ORIENTED DESIGN</span><span>CORE JAVA</span></div>
+            <h3 id="bank-title">Secure Bank<br>Management System</h3>
+            <p class="project-lede">A command-line banking application for practising object-oriented design, authentication, transaction handling and persistent data.</p>
+            <div class="case-grid">
+              <div><span class="case-label">THE PROBLEM</span><p>Account operations need clear rules for authentication, transfers, balances and transaction history.</p></div>
+              <div><span class="case-label">MY ROLE</span><p>Core Java application design and implementation.</p></div>
+              <div><span class="case-label">THE PROCESS</span><p>Separate account models, transaction data, banking operations and persistence responsibilities.</p></div>
+              <div><span class="case-label">THE SOLUTION</span><p>HashMap account lookup, file I/O, PIN checks and account lockout after repeated failed attempts.</p></div>
+            </div>
+            <div class="project-result"><span>OUTCOME / LEARNING BUILD</span><p>A command-line banking app with account types, transfers and persisted transaction history. It is a learning project, not production banking software.</p></div>
+            <div class="project-note"><strong>Security note</strong><span>PIN hashing is demonstrated with SHA-256 for learning. This is not production-grade password storage and the project is not a real banking system.</span></div>
+            <div class="project-footer">
+              <div class="tag-list" aria-label="Technologies used"><span>Java</span><span>OOP</span><span>HashMap</span><span>File I/O</span><span>SHA-256</span><span>Exception handling</span></div>
+              <a class="project-link" href="https://github.com/Anurag-gg04/secure-bank-management-system" target="_blank" rel="noopener noreferrer">View repository <span aria-hidden="true">↗</span></a>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="work-footnote"><span>NOTE / 01</span> Project graphics are custom illustrations of the underlying flows and architecture, not screenshots of production interfaces. No user-scale or performance metrics are claimed.</p>
+    </section>
+
+    <section class="about section" id="about" aria-labelledby="about-title">
+      <div class="shell">
+        <div class="section-kicker" data-reveal><span>03 / ABOUT</span><span class="section-kicker__line"></span><span>HOW I THINK ABOUT BUILDING</span></div>
+        <div class="about-layout">
+          <div class="about-heading" data-reveal><p class="eyebrow">A LITTLE CONTEXT</p><h2 id="about-title">Curiosity gets<br>me started.<br><em>Systems thinking</em><br>keeps me going.</h2></div>
+          <div class="about-copy" data-reveal>
+            <p class="about-copy__lead">I’m pursuing a B.Tech in Computer Science and Engineering at DIT University, specialising in Cyber Security and Privacy.</p>
+            <p>I enjoy understanding what sits beneath an interface: how a request moves through an application, how a database responds, and which edge cases can quietly turn into bugs. Most of my project work centres on Java, backend development and security-aware engineering.</p>
+            <p>I learn by making things, testing assumptions and going back to the code when the first solution is not good enough.</p>
+            <a class="inline-link" href="https://github.com/Anurag-gg04" target="_blank" rel="noopener noreferrer">See what I’m building on GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="toolkit section shell" id="toolkit" aria-labelledby="toolkit-title">
+      <div class="section-kicker" data-reveal><span>04 / TOOLKIT & PROCESS</span><span class="section-kicker__line"></span><span>WHAT I REACH FOR</span></div>
+      <div class="section-heading section-heading--toolkit" data-reveal><div><p class="eyebrow">THE WORKING SET</p><h2 id="toolkit-title">Tools are useful.<br><em>Fundamentals travel.</em></h2></div><p class="section-heading__aside">I organise my work around clear requirements, small decisions and checks that catch mistakes before they spread.</p></div>
+      <div class="toolkit-grid">
+        <div class="skill-stack" data-reveal>
+          <article class="skill-item"><span class="skill-index">01</span><div><h3>Languages</h3><p>Java, JavaScript, C, SQL</p></div><span class="skill-symbol" aria-hidden="true">{ }</span></article>
+          <article class="skill-item"><span class="skill-index">02</span><div><h3>Backend & web</h3><p>Spring Boot, Spring Security, JWT, REST APIs, MySQL, Redis, RabbitMQ, Docker, HTML5, CSS3</p></div><span class="skill-symbol" aria-hidden="true">↗</span></article>
+          <article class="skill-item"><span class="skill-index">03</span><div><h3>Security</h3><p>Vulnerability assessment, OWASP standards, Burp Suite, OWASP ZAP, OpenVAS, Nessus</p></div><span class="skill-symbol" aria-hidden="true">⌑</span></article>
+          <article class="skill-item"><span class="skill-index">04</span><div><h3>Engineering foundations</h3><p>Data structures & algorithms, OOP, complexity analysis, debugging, JUnit 5, Git, GitHub, Maven, Linux/Unix</p></div><span class="skill-symbol" aria-hidden="true">⌘</span></article>
+        </div>
+        <div class="process-panel" data-reveal>
+          <div class="process-panel__head"><span>MY DEFAULT WORKFLOW</span><span>02 → 05</span></div>
+          <ol class="process-list">
+            <li><span>01</span><div><b>Understand the behaviour</b><small>Write down the requirement, constraints and failure cases.</small></div></li>
+            <li><span>02</span><div><b>Model the moving parts</b><small>Choose boundaries for data, services and responsibilities.</small></div></li>
+            <li><span>03</span><div><b>Build the smallest useful slice</b><small>Implement the core path before polishing the edges.</small></div></li>
+            <li><span>04</span><div><b>Test what can go wrong</b><small>Validate input, check state changes and revisit assumptions.</small></div></li>
+            <li><span>05</span><div><b>Document the trade-offs</b><small>Make limitations visible instead of hiding them.</small></div></li>
+          </ol>
+          <p class="process-panel__note">A simple process, repeated carefully.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="education section" id="education" aria-labelledby="education-title">
+      <div class="shell education-layout">
+        <div class="section-kicker" data-reveal><span>05 / BACKGROUND</span><span class="section-kicker__line"></span><span>EDUCATION & RECOGNITION</span></div>
+        <div class="education-grid">
+          <div class="education-heading" data-reveal><p class="eyebrow">THE FOUNDATION</p><h2 id="education-title">Learning is<br><em>part of the build.</em></h2></div>
+          <div class="education-content" data-reveal>
+            <article class="education-card"><div class="education-card__date">AUG 2023 — MAY 2027 <span>EXPECTED</span></div><h3>DIT University</h3><p>B.Tech in Computer Science and Engineering</p><small>Specialisation: Cyber Security and Privacy <i>·</i> Dehradun, India</small></article>
+            <div class="recognition">
+              <div class="recognition__heading"><h3>Selected certifications & achievements</h3><span>01—04</span></div>
+              <div class="recognition-row"><span>01</span><b>Cybersecurity Virtual Experience Program</b><small>Commonwealth Bank / Forage</small></div>
+              <div class="recognition-row"><span>02</span><b>Java Basics & CSS Basics</b><small>HackerRank</small></div>
+              <div class="recognition-row"><span>03</span><b>CodeFusion Coding Competition — Finalist</b><small>Manipal University Jaipur</small></div>
+              <div class="recognition-row"><span>04</span><b>AlgoQuest 2026</b><small>Participant</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact" aria-labelledby="contact-title">
+      <div class="shell">
+        <div class="section-kicker section-kicker--contact" data-reveal><span>06 / CONTACT</span><span class="section-kicker__line"></span><span>THE NEXT CONVERSATION</span></div>
+        <div class="contact-content" data-reveal>
+          <p class="eyebrow">HAVE A GOOD PROBLEM?</p>
+          <h2 id="contact-title">Let’s build<br><em>something that works.</em></h2>
+          <div class="contact-bottom">
+            <div><p class="contact-copy">Open to connecting about entry-level software engineering opportunities, backend projects and thoughtful collaboration.</p><a class="contact-email" href="mailto:tomaranurag724@gmail.com">tomaranurag724@gmail.com <span aria-hidden="true">↗</span></a></div>
+            <div class="contact-links"><a href="https://github.com/Anurag-gg04" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a><button class="copy-email" type="button" data-copy-email data-email="tomaranurag724@gmail.com">Copy email <span aria-hidden="true">⧉</span></button><span class="copy-status" aria-live="polite" aria-atomic="true"></span></div>
+          </div>
+        </div>
+        <footer class="site-footer">
+          <a class="footer-mark" href="#top" aria-label="Back to top">AT<span>·</span></a>
+          <span class="footer-copy">© <span data-year>2026</span> ANURAG TOMAR</span>
+          <button class="easter-egg" type="button" data-easter-egg aria-expanded="false">A QUIET DETAIL <span aria-hidden="true">✳</span></button>
+          <a class="back-top" href="#top">BACK TO TOP ↑</a>
+          <p class="easter-note" data-easter-note hidden>Good software is a thousand small decisions made with care.</p>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <div class="custom-cursor" aria-hidden="true"><span></span></div>
+  <script src="assets/js/main.js" defer></script>
+</body>
 </html>

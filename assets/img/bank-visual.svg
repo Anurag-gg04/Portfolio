@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 620" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="90" y1="20" x2="850" y2="590" gradientUnits="userSpaceOnUse"><stop stop-color="#2C2A24"/><stop offset="1" stop-color="#171A17"/></linearGradient>
+    <pattern id="grid" width="30" height="30" patternUnits="userSpaceOnUse"><path d="M30 0H0V30" stroke="#DED0AF" stroke-opacity=".055"/></pattern>
+  </defs>
+  <rect width="920" height="620" rx="22" fill="url(#bg)"/><rect width="920" height="620" rx="22" fill="url(#grid)"/>
+  <rect x="50" y="46" width="820" height="528" rx="11" fill="#211F1B" stroke="#BAA985" stroke-opacity=".3"/>
+  <path d="M50 103H870" stroke="#BAA985" stroke-opacity=".25"/>
+  <text x="80" y="81" fill="#F2E9D7" font-family="Arial,sans-serif" font-size="15" font-weight="700" letter-spacing="2">SECURE BANK MANAGEMENT</text>
+  <text x="739" y="80" fill="#B4A787" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.6">CORE JAVA / CLI</text>
+  <text x="82" y="151" fill="#D8A95E" font-family="Arial,sans-serif" font-size="10" letter-spacing="2.2">APPLICATION STRUCTURE</text>
+  <text x="82" y="188" fill="#F2E9D7" font-family="Arial,sans-serif" font-size="29" font-weight="700" letter-spacing="-1">Separate the rules. Keep the record.</text>
+  <text x="82" y="215" fill="#B6B1A2" font-family="Arial,sans-serif" font-size="12">A simplified architecture sketch — not a live banking interface.</text>
+  <g>
+    <rect x="86" y="274" width="200" height="172" rx="8" fill="#302D26" stroke="#9F9171" stroke-opacity=".48"/>
+    <text x="108" y="303" fill="#D8A95E" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.7">MODEL</text>
+    <text x="108" y="340" fill="#F2E9D7" font-family="Arial,sans-serif" font-size="18" font-weight="700">Account</text>
+    <path d="M108 356H260" stroke="#9F9171" stroke-opacity=".35"/>
+    <text x="108" y="382" fill="#B6B1A2" font-family="Arial,sans-serif" font-size="11">SavingsAccount</text>
+    <text x="108" y="405" fill="#B6B1A2" font-family="Arial,sans-serif" font-size="11">CurrentAccount</text>
+    <text x="108" y="428" fill="#B6B1A2" font-family="Arial,sans-serif" font-size="11">Transaction</text>
+    <path d="M286 360H350" stroke="#D8A95E" stroke-opacity=".7" stroke-width="1.5"/><path d="M342 352L350 360L342 368" stroke="#D8A95E" stroke-width="1.5"/>
+    <rect x="352" y="274" width="200" height="172" rx="8" fill="#302D26" stroke="#9F9171" stroke-opacity=".48"/>
+    <text x="374" y="303" fill="#D8A95E" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.7">SERVICE</text>
+    <text x="374" y="340" fill="#F2E9D7" font-family="Arial,sans-serif" font-size="18" font-weight="700">BankManager</text>
+    <path d="M374 356H526" stroke="#9F9171" stroke-opacity=".35"/>
+    <text x="374" y="382" fill="#B6B1A2" font-family="Arial,sans-serif" font-size="11">Authentication</text>
+    <text x="374" y="405" fill="#B6B1A2" font-family="Arial,sans-serif" font-size="11">Transfers + balances</text>
+    <text x="374" y="428" fill="#B6B1A2" font-family="Arial,sans-serif" font-size="11">Account lookup</text>
+    <path d="M552 360H616" stroke="#D8A95E" stroke-opacity=".7" stroke-width="1.5"/><path d="M608 352L616 360L608 368" stroke="#D8A95E" stroke-width="1.5"/>
+    <rect x="618" y="274" width="216" height="172" rx="8" fill="#302D26" stroke="#9F9171" stroke-opacity=".48"/>
+    <text x="640" y="303" fill="#D8A95E" font-family="Arial,sans-serif" font-size="9" letter-spacing="1.7">PERSISTENCE</text>
+    <text x="640" y="340" fill="#F2E9D7" font-family="Arial,sans-serif" font-size="18" font-weight="700">Local file</text>
+    <path d="M640 356H812" stroke="#9F9171" stroke-opacity=".35"/>
+    <text x="640" y="382" fill="#B6B1A2" font-family="Arial,sans-serif" font-size="11">Account records</text>
+    <text x="640" y="405" fill="#B6B1A2" font-family="Arial,sans-serif" font-size="11">Transaction history</text>
+    <text x="640" y="428" fill="#B6B1A2" font-family="Arial,sans-serif" font-size="11">Reload on startup</text>
+  </g>
+  <rect x="86" y="474" width="748" height="54" rx="7" fill="#D8A95E" fill-opacity=".09" stroke="#D8A95E" stroke-opacity=".36"/>
+  <circle cx="111" cy="501" r="9" fill="#D8A95E" fill-opacity=".18"/><path d="M107 501L110 504L116 497" stroke="#D8A95E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="133" y="498" fill="#E9D6AC" font-family="Arial,sans-serif" font-size="10" font-weight="700" letter-spacing="1.2">LEARNING PROJECT</text>
+  <text x="133" y="514" fill="#B6B1A2" font-family="Arial,sans-serif" font-size="10">Demonstrates OOP, validation and local persistence — not production banking security.</text>
+</svg>

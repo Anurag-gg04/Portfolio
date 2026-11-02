@@ -1,0 +1,17 @@
+{
+  "name": "Anurag Tomar — Portfolio",
+  "short_name": "Anurag Tomar",
+  "description": "Java backend engineering and security-aware software projects.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f0e7",
+  "theme_color": "#f4f0e7",
+  "icons": [
+    {
+      "src": "assets/img/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}

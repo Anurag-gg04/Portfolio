@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#17211e" stroke-opacity=".06"/></pattern>
+    <linearGradient id="panel" x1="760" y1="60" x2="1150" y2="580" gradientUnits="userSpaceOnUse"><stop stop-color="#263831"/><stop offset="1" stop-color="#14201c"/></linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="#f4f0e7"/><rect width="1200" height="630" fill="url(#grid)"/>
+  <rect x="54" y="54" width="56" height="56" rx="14" fill="#17211e"/><text x="82" y="91" fill="#f4f0e7" font-family="Arial,sans-serif" font-size="25" font-weight="800" text-anchor="middle">AT<tspan fill="#d56a48">·</tspan></text>
+  <text x="134" y="90" fill="#57635c" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">DEHRADUN, INDIA / CLASS OF 2027</text>
+  <text x="56" y="204" fill="#a9442c" font-family="Arial,sans-serif" font-size="16" letter-spacing="3">JAVA  ·  BACKEND  ·  SECURE SOFTWARE</text>
+  <text x="52" y="320" fill="#17211e" font-family="Arial,sans-serif" font-size="84" font-weight="800" letter-spacing="-5">Anurag Tomar</text>
+  <text x="56" y="390" fill="#17211e" font-family="Arial,sans-serif" font-size="37" font-weight="700" letter-spacing="-1.5">I build the systems behind useful software.</text>
+  <text x="57" y="464" fill="#57635c" font-family="Arial,sans-serif" font-size="20">Java backend engineering · Security-aware applications</text>
+  <rect x="820" y="120" width="326" height="390" rx="18" fill="url(#panel)" stroke="#17211e" stroke-opacity=".15"/>
+  <g stroke="#e7e8de" stroke-opacity=".12"><path d="M842 170H1124M842 212H1124M842 254H1124M842 296H1124M842 338H1124M842 380H1124M842 422H1124"/><path d="M874 146V478M916 146V478M958 146V478M1000 146V478M1042 146V478M1084 146V478"/></g>
+  <g fill="#263831" stroke="#e6ad4c" stroke-width="1.5"><rect x="867" y="178" width="114" height="54" rx="8"/><rect x="991" y="284" width="125" height="54" rx="8"/><rect x="867" y="390" width="114" height="54" rx="8"/></g>
+  <g fill="#f4f0e7" font-family="Arial,sans-serif" font-size="12" font-weight="700" letter-spacing="1"><text x="924" y="210" text-anchor="middle">REQUEST</text><text x="1053" y="316" text-anchor="middle">SERVICE</text><text x="924" y="422" text-anchor="middle">DATA</text></g>
+  <path d="M981 205L1048 275M991 311L981 390" stroke="#e6ad4c" stroke-width="2" stroke-dasharray="5 6"/>
+  <circle cx="1048" cy="275" r="5" fill="#e6ad4c"/><circle cx="981" cy="390" r="5" fill="#e6ad4c"/>
+  <text x="845" y="486" fill="#bac4bc" font-family="Arial,sans-serif" font-size="10" letter-spacing="2">THINK IN LAYERS / BUILD WITH INTENT</text>
+  <path d="M56 555H1144" stroke="#d9d6ca"/><text x="57" y="590" fill="#57635c" font-family="Arial,sans-serif" font-size="12" letter-spacing="2">ANURAGTOMAR.DEV</text><text x="1140" y="590" fill="#a9442c" font-family="Arial,sans-serif" font-size="12" text-anchor="end" letter-spacing="2">SELECTED ENGINEERING WORK  ↗</text>
+</svg>
