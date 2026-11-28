@@ -1,64 +1,73 @@
-# Anurag Tomar — Portfolio
+# Anurag Tomar — Developer Portfolio
 
-A responsive, static portfolio built with semantic HTML, modern CSS and vanilla JavaScript. No framework, bundler, animation library or runtime dependency is required.
+A React + Vite portfolio served by an Express backend. The built-in Portfolio Guide uses the Gemini API through the server; the API key is never sent to the browser.
 
-## Run locally
+## Run locally in Visual Studio Code
 
-Open `index.html` in a browser, or serve the folder with any static server. For example, from this directory:
+### Requirements
 
-```bash
-python -m http.server 8000
+- Node.js 22 or later
+- npm (included with Node.js)
+- A Gemini API key from [Google AI Studio](https://aistudio.google.com/apikey)
+
+### Setup
+
+1. Extract the ZIP archive.
+2. Open the extracted project folder in VS Code (`File` → `Open Folder`).
+3. Open the integrated terminal (`Terminal` → `New Terminal`). Make sure the terminal is in the folder containing `package.json`.
+4. Check Node.js: `node -v`. It should report `v22` or later.
+5. Install dependencies:
+
+   ```powershell
+   npm install
+   ```
+
+6. Create the local environment file:
+
+   ```powershell
+   Copy-Item .env.example .env
+   ```
+
+7. Open `.env` in VS Code and replace `MY_GEMINI_API_KEY` with your real Gemini API key. Keep the key between quotes. You can leave `APP_URL` unchanged for local development.
+8. Start the app:
+
+   ```powershell
+   npm run dev
+   ```
+
+9. Open [http://localhost:3000](http://localhost:3000). The Express backend and Vite frontend run together; you do not need a second terminal.
+10. To stop the server, press `Ctrl+C` in the terminal.
+
+## Chatbot configuration
+
+- The existing chatbot interface, animations, and layout are kept as part of the portfolio.
+- Portfolio knowledge and answer rules are maintained in `src/utils/chatLogic.ts`. Update this file when portfolio facts or response behavior change.
+- The Gemini API request is handled by `server.ts`; the `GEMINI_API_KEY` is read only on the server.
+- The chatbot uses the portfolio data in `src/data/portfolioData.ts` as its source of truth.
+- Do not put a real API key in frontend files or commit the `.env` file.
+
+## Useful checks
+
+Build the production frontend:
+
+```powershell
+npm run build
 ```
 
-Then open `http://localhost:8000`.
+Check TypeScript diagnostics:
 
-## Deploy
-
-Upload the **contents of this folder** to Netlify, Vercel static hosting or GitHub Pages. The custom `404.html` is included for static hosts that support it. The canonical URL and social-preview metadata currently assume `https://anuragtomar.netlify.app/`; change these together if you use another domain.
-
-## Before publishing
-
-1. The site metadata currently uses `https://anuragtomar.netlify.app/`, the Netlify portfolio address previously used. Replace it in `index.html`, `robots.txt` and `sitemap.xml` if you deploy to a different domain.
-2. Confirm the CineBook repository URL. The supplied profile did not identify a public repository, so the project currently links to the GitHub profile rather than an invented repo.
-3. Confirm the NetSentry demo is still live; it is linked to the previously supplied Render URL.
-4. The current uploaded CV includes an internship entry, so it is not bundled as a public download in this portfolio build. Add a CV version that matches the content you want to publish as `assets/Anurag-Tomar-Resume.pdf` and add a download link if needed.
-5. Review the project descriptions and confirm that each feature is still present in the public build before publishing.
-
-## Design and engineering notes
-
-See [`DESIGN-NOTES.md`](DESIGN-NOTES.md) for the audit, creative direction, design tokens, contrast ratios and information architecture.
-
-
-- **Creative concept:** an engineering field notebook — warm paper, ink, signal-rust accents, numbered rails and diagrams that explain the underlying systems.
-- **Typography:** Manrope for display/body and IBM Plex Mono for labels. Both load from Google Fonts with system fallbacks and `display=swap`.
-- **Themes:** follows `prefers-color-scheme` by default; the manual theme switch persists an explicit preference in local storage.
-- **Motion:** IntersectionObserver reveals, CSS scroll-driven reading progress where supported, a low-amplitude magnetic CTA, and a custom pointer detail on precise desktop pointers. All are disabled or reduced for `prefers-reduced-motion`.
-- **Accessibility:** skip link, semantic landmarks, visible focus rings, keyboard-operable navigation, inert closed mobile navigation, reduced-motion support, labelled controls and live feedback for copy-email.
-- **Performance:** no framework, no icon or animation library, custom SVG project illustrations instead of large stock images, lazy-loaded visual assets, fixed image dimensions, and no third-party scripts.
-- **Honesty:** no fabricated testimonials or performance figures. Project illustrations are labelled as illustrative. Secure Bank includes a note that SHA-256 PIN hashing is a learning demonstration and not production-grade password storage.
-
-## Files
-
-```text
-anurag-portfolio/
-├── index.html
-├── 404.html
-├── robots.txt
-├── sitemap.xml
-├── site.webmanifest
-├── README.md
-├── DESIGN-NOTES.md
-└── assets/
-    ├── css/styles.css
-    ├── js/main.js
-    └── img/
-        ├── favicon.svg
-        ├── og-card.png
-        ├── cinebook-visual.svg
-        ├── netsentry-visual.svg
-        └── bank-visual.svg
+```powershell
+npm run lint
 ```
 
-## No build step
+Run the chatbot utility tests with Node.js 22+:
 
-The site is deliberately static. There is no npm install, build command or JavaScript framework to maintain.
+```powershell
+node --experimental-strip-types --test src/utils/chatLogic.test.ts
+```
+
+## Troubleshooting
+
+- **Chat says the Gemini key is not configured:** confirm that `.env` is in the same folder as `package.json` and that `GEMINI_API_KEY` contains your key. Restart `npm run dev` after editing `.env`.
+- **The page opens but chat requests fail:** check the terminal running `npm run dev` for the backend error and confirm the API key's project has Gemini API access/quota.
+- **Port 3000 is already in use:** stop the other process using port 3000, then start the app again.

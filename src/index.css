@@ -1,0 +1,168 @@
+@import "tailwindcss";
+
+:root {
+  --bg-canvas: #010A03;
+  --bg-surface: #051308;
+  --bg-surface-alt: #0B2110;
+  --bg-void: #020804;
+  --text-primary: #E6FFE6;
+  --text-secondary: #C8ECC8;
+  --text-muted: #A0BFA0;
+  --border-hairline: rgba(79, 255, 75, 0.12);
+  --border-strong: rgba(0, 255, 127, 0.35);
+  --accent-primary: #00FF7F;
+  --accent-highlight: #4FFF4B;
+  --accent-secondary: #F59E0B;
+  --accent-ink: #010A03;
+
+  --font-display: 'Bricolage Grotesque', -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+
+  --scrollbar-thumb: #00FF7F;
+  --scrollbar-thumb-hover: #4FFF4B;
+  --scrollbar-track: #010A03;
+}
+
+html {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  font-family: var(--font-sans);
+  scroll-behavior: auto;
+  color-scheme: dark;
+  overflow-x: clip;
+}
+
+body {
+  background-color: var(--bg-canvas);
+  color: var(--text-primary);
+  overflow-x: clip;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--scrollbar-track);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(0, 255, 127, 0.35);
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--scrollbar-thumb-hover);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-sans-body {
+  font-family: var(--font-sans);
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.text-emerald-gradient {
+  background: linear-gradient(90deg, #00FF7F 0%, #4FFF4B 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.text-balance {
+  text-wrap: balance;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent-primary);
+  outline-offset: 2px;
+}
+
+.skip-link {
+  position: fixed;
+  top: -100px;
+  left: 1rem;
+  z-index: 100;
+  padding: 0.75rem 1.25rem;
+  border-radius: 0.375rem;
+  background-color: var(--accent-primary);
+  color: var(--accent-ink);
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  transition: top 0.2s ease;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Signature 3D CTA pulse matching reference obsidian-emerald studio */
+@keyframes ctaGlowPulse {
+  0%, 100% {
+    box-shadow: 0 0 4px rgba(0, 255, 127, 0.35), 0 0 14px rgba(0, 255, 127, 0.2), 0 0 32px rgba(0, 255, 127, 0.1);
+  }
+  50% {
+    box-shadow: 0 0 12px rgba(0, 255, 127, 0.9), 0 0 32px rgba(0, 255, 127, 0.65), 0 0 68px rgba(79, 255, 75, 0.4);
+  }
+}
+
+.cta-glow-pulse {
+  animation: ctaGlowPulse 2.4s ease-in-out infinite;
+}
+
+.cta-glow-hover:hover {
+  animation-play-state: paused;
+  box-shadow: 0 0 14px #00FF7F, 0 0 42px rgba(0, 255, 127, 0.85), 0 0 96px rgba(79, 255, 75, 0.55);
+}
+
+@keyframes slow-spin-3d {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.spin-slow {
+  animation: slow-spin-3d 6s linear infinite;
+}
+
+@keyframes chat-bar-pulse {
+  0%, 100% {
+    transform: scaleY(0.42);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+.chat-typing-bar {
+  animation: chat-bar-pulse 0.9s cubic-bezier(0.22, 1, 0.36, 1) infinite;
+  transform-origin: bottom center;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cta-glow-pulse {
+    animation: none;
+    box-shadow: 0 0 8px rgba(0, 255, 127, 0.6), 0 0 24px rgba(0, 255, 127, 0.4);
+  }
+  .spin-slow {
+    animation: none;
+  }
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
